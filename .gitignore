@@ -34,3 +34,6 @@ vendor/
 
 # Node (kontroly pravopisu a Markdownu)
 node_modules/
+
+# Internal source material (PDFs), kept local only
+ref/

@@ -7,10 +7,11 @@
   ],
   "dictionaries": ["project-words"],
   "ignorePaths": ["node_modules/**", "_site/**", "report/**", "vendor/**", "package-lock.json"],
-  "ignoreRegExpList": ["markdown-code-block", "markdown-inline-code", "front-matter-keys"],
+  "ignoreRegExpList": ["markdown-code-block", "markdown-inline-code", "front-matter-keys", "math"],
   "patterns": [
     { "name": "markdown-code-block", "pattern": "/^\\s*```[\\s\\S]*?^\\s*```/gm" },
     { "name": "markdown-inline-code", "pattern": "/`[^`\\n]+`/g" },
-    { "name": "front-matter-keys", "pattern": "/^(title|parent|nav_order|nav_exclude|has_children|permalink):/gm" }
+    { "name": "front-matter-keys", "pattern": "/^(title|parent|nav_order|nav_exclude|has_children|permalink):/gm" },
+    { "name": "math", "pattern": "/\\$\\$[\\s\\S]*?\\$\\$/g" }
   ]
 }
