@@ -19,6 +19,7 @@ zero-knowledge dôkazy pre klientov. Projekt vychádza z článku
 | --- | --- |
 | [Tím](tim.md) | členovia a ich role |
 | [Architektúra](architecture/index.md) | komponenty systému a ich prepojenie |
+| [Návrh blockchainu](navrh/index.md) | B2B lotéria pre LLM inferenciu: časti, vzorce, rozhrania, plán implementácie |
 | [Rozhodnutia (ADR)](decisions/index.md) | prečo sme sa rozhodli tak, ako sme sa rozhodli |
 | [Zápisnice](meetings/index.md) | záznamy zo stretnutí tímu a konzultácií |
 | [Ako písať dokumentáciu](ako-pisat.md) | pravidlá a lokálne spustenie webu |
