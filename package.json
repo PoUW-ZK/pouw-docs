@@ -7,8 +7,8 @@
   },
   "devDependencies": {
     "@cspell/dict-sk-sk": "^1.1.8",
-    "cspell": "^10.4.0",
-    "markdownlint-cli2": "^0.24.0"
+    "cspell": "^10.6.0",
+    "markdownlint-cli2": "^0.24.2"
   },
   "overrides": {
     "smol-toml": "^1.9.1"
